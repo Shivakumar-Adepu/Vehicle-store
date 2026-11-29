@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>TorqueLine — Precision OEM &amp; Performance Vehicle Parts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="announce">
+    <span>Genuine OEM &amp; Motorsport Grade Parts</span>
+    <span class="dot" aria-hidden="true">·</span>
+    <span>Complimentary express shipping over ₹1,999</span>
+    <span class="dot" aria-hidden="true">·</span>
+    <span>1-Year Fitment &amp; Craftsmanship Warranty</span>
+  </div>
+
+  <header>
+    <div class="bar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M20.2 15.5 14.6 13M3.8 15.5 9.4 13"/></svg>
+        </span>
+        Torque<span>Line</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="active">Catalog</a>
+        <a href="fitment.html">Fitment Guide</a>
+        <a href="workshop.html">Workshop</a>
+        <a href="builds.html">Builds &amp; Journal</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="search-wrap">
+        <svg class="s-ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="q" class="search" type="search" placeholder="Search part, SKU (TL-BRK-340), brand..." aria-label="Search vehicle parts">
+        <button class="s-clr" id="qclr" type="button" aria-label="Clear search" hidden>✕</button>
+      </div>
+      <div class="hb">
+        <button class="ib" id="wb" aria-label="Saved garage parts">
+          <span class="ico" aria-hidden="true">♡</span>
+          <span class="lbl">Garage</span>
+          <b id="wc">0</b>
+        </button>
+        <button class="ib pr2" id="cb" aria-label="Open parts bag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="lbl">Bag</span>
+          <b id="cc">0</b>
+        </button>
+        <button class="menu-btn" id="mbtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav class="mob-nav" id="mobnav" aria-label="Mobile navigation">
+      <a href="index.html" class="active">Catalog</a>
+      <a href="fitment.html">Fitment Guide</a>
+      <a href="workshop.html">Workshop</a>
+      <a href="builds.html">Builds &amp; Journal</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1800&q=80" data-fb="https://images.unsplash.com/photo-1747000720350-0a884798d6ef?auto=format&fit=crop&w=1800&q=80" alt="Automotive technician tuning a performance engine bay" width="1800" height="900">
+    <div class="hc">
+      <div class="hero-copy">
+        <span class="eyebrow">OEM Spec &amp; Motorsport Atelier</span>
+        <h1>Engineered parts for <em>every</em> mile ahead.</h1>
+        <p>Precision-machined brake systems, forged alloy wheels, coilover suspension, and diagnostic-grade components — tested for fitment and built to endure.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#shop">Browse catalog</a>
+          <a class="cta-ghost" href="fitment.html">Check vehicle fitment</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <span class="hc-kicker">Precision Benchmarks</span>
+        <div class="hc-stats">
+          <div><b>100%</b><span>OEM Verified</span></div>
+          <div><b>24h</b><span>Bay Dispatch</span></div>
+          <div><b>1 Yr</b><span>Part Warranty</span></div>
+        </div>
+        <p class="hc-note">Every component carries serialized QC inspection and direct bolt-on fitment guidance.</p>
+      </div>
+    </div>
+  </section>
+
+  <ul class="trust">
+    <li>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <span><b>Exact-Fitment Guarantee</b> across sedans, SUVs &amp; coupes</span>
+    </li>
+    <li>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+      <span><b>Free insured delivery</b> on orders above ₹1,999</span>
+    </li>
+    <li>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+      <span><b>1-Year Warranty</b> &amp; 7-day sealed-part returns</span>
+    </li>
+  </ul>
+
+  <main>
+    <section class="sys-section" aria-label="Shop by system">
+      <span class="sec-kicker">Explore Systems</span>
+      <h2>Shop by vehicle system</h2>
+      <div class="sys-grid">
+        <button class="sys-card" type="button" data-sys="Brakes &amp; Wheels">
+          <img src="https://images.unsplash.com/photo-1747330038945-fb39f6e4b73c?auto=format&fit=crop&w=640&q=80" alt="Performance brake rotor and alloy spoke" loading="lazy">
+          <span>3 Components</span>
+          <b>Brakes &amp; Wheels</b>
+        </button>
+        <button class="sys-card" type="button" data-sys="Engine &amp; Exhaust">
+          <img src="https://images.unsplash.com/photo-1747000720350-0a884798d6ef?auto=format&fit=crop&w=640&q=80" alt="Billet intake manifold and engine bay" loading="lazy">
+          <span>3 Components</span>
+          <b>Engine &amp; Exhaust</b>
+        </button>
+        <button class="sys-card" type="button" data-sys="Suspension">
+          <img src="https://images.unsplash.com/photo-1760836395716-7dd00b71311a?auto=format&fit=crop&w=640&q=80" alt="Adjustable coilover suspension kit" loading="lazy">
+          <span>2 Components</span>
+          <b>Suspension</b>
+        </button>
+        <button class="sys-card" type="button" data-sys="Lighting &amp; Interior">
+          <img src="https://images.unsplash.com/photo-1659671028481-c271e9e15443?auto=format&fit=crop&w=640&q=80" alt="Matrix LED projector headlight" loading="lazy">
+          <span>3 Components</span>
+          <b>Lighting &amp; Interior</b>
+        </button>
+        <button class="sys-card" type="button" data-sys="Garage Tools">
+          <img src="https://images.unsplash.com/photo-1613206485381-b028e578e791?auto=format&fit=crop&w=640&q=80" alt="Chrome-vanadium mechanic wrenches" loading="lazy">
+          <span>1 Kit</span>
+          <b>Garage Tools</b>
+        </button>
+      </div>
+    </section>
+
+    <section id="shop">
+      <div class="fitment-bar" aria-label="Vehicle compatibility filter">
+        <div class="fit-left">
+          <span class="fit-ico" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+          </span>
+          <div>
+            <b>Vehicle Fitment</b>
+            <span id="fit-status">Showing parts across all vehicle platforms</span>
+          </div>
+        </div>
+        <div class="fit-controls">
+          <select id="veh" class="fi" aria-label="Select vehicle type">
+            <option value="All">All Vehicles</option>
+            <option value="Sedan &amp; Hatchback">Sedan &amp; Hatchback</option>
+            <option value="SUV &amp; 4x4">SUV &amp; 4x4</option>
+            <option value="Performance Coupe">Performance Coupe</option>
+            <option value="Universal &amp; Garage">Universal &amp; Garage</option>
+          </select>
+          <button class="fit-reset" id="fit-reset" type="button" hidden>Reset filters</button>
+        </div>
+      </div>
+
+      <div class="head">
+        <div>
+          <span class="sec-kicker">Parts Inventory</span>
+          <div class="title-row">
+            <h2>Precision Components</h2>
+            <span class="count-pill" id="rcount">12 parts</span>
+          </div>
+        </div>
+        <div class="tools">
+          <select id="brand" class="fi" aria-label="Filter by brand"></select>
+          <select id="sort" class="fi" aria-label="Sort parts">
+            <option value="f">Sort: Featured</option>
+            <option value="lo">Price: Low to high</option>
+            <option value="hi">Price: High to low</option>
+            <option value="rt">Top rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="chips" id="chips" role="tablist" aria-label="Part categories"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="pillars" aria-label="Workshop and fitment resources">
+      <div>
+        <span class="eyebrow">Beyond the part</span>
+        <h2>Complete atelier support from fitment to bay install.</h2>
+        <p>Verify exact bolt patterns in our Fitment Guide, schedule certified installation at partner workshops, or inspect real customer builds.</p>
+        <div class="hero-actions">
+          <a class="cta" href="workshop.html">Book workshop bay</a>
+          <a class="cta-ghost" href="builds.html">Explore builds</a>
+        </div>
+      </div>
+      <div class="pillar-cards">
+        <a class="pillar-card" href="fitment.html">
+          <span>01 · FITMENT</span>
+          <b>Model &amp; PCD Matrix</b>
+          <small>Match bolt patterns, hub bore, and rotor clearance to your exact car.</small>
+        </a>
+        <a class="pillar-card" href="workshop.html">
+          <span>02 · INSTALL</span>
+          <b>Certified Partner Bays</b>
+          <small>Corner-balancing, torque calibration, and Canbus headlight coding.</small>
+        </a>
+        <a class="pillar-card" href="about.html">
+          <span>03 · SOURCING</span>
+          <b>Parts Concierge</b>
+          <small>Request rare OEM chassis parts or custom forged offsets directly.</small>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="fw">
+      <div class="f-brand">
+        <a class="logo" href="index.html">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M20.2 15.5 14.6 13M3.8 15.5 9.4 13"/></svg>
+          </span>
+          Torque<span>Line</span>
+        </a>
+        <p>Engineered OEM replacement and performance upgrade components for workshops, enthusiasts, and everyday drivers.</p>
+      </div>
+      <div class="f-meta">
+        <div>
+          <h4>Explore</h4>
+          <div class="f-links">
+            <a href="index.html">Parts Catalog</a>
+            <a href="fitment.html">Fitment Guide</a>
+            <a href="workshop.html">Workshop &amp; Bays</a>
+            <a href="builds.html">Builds &amp; Journal</a>
+            <a href="about.html">About &amp; Concierge</a>
+          </div>
+        </div>
+        <div>
+          <h4>Part Systems</h4>
+          <div class="f-links" id="flinks">
+            <a href="index.html?cat=Brakes+%26+Wheels#shop" data-cat="Brakes &amp; Wheels">Brakes &amp; Wheels</a>
+            <a href="index.html?cat=Engine+%26+Exhaust#shop" data-cat="Engine &amp; Exhaust">Engine &amp; Exhaust</a>
+            <a href="index.html?cat=Suspension#shop" data-cat="Suspension">Suspension</a>
+            <a href="index.html?cat=Lighting+%26+Interior#shop" data-cat="Lighting &amp; Interior">Lighting &amp; Interior</a>
+            <a href="index.html?cat=Garage+Tools#shop" data-cat="Garage Tools">Garage Tools</a>
+          </div>
+        </div>
+        <div>
+          <h4>Workshop Support</h4>
+          <p class="f-note">Demo vehicle parts storefront. Saved garage items and bag contents persist locally in your browser; no real transactions occur.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="ov" id="ov"></div>
+
+  <aside class="drawer" id="drawer" aria-label="Parts Bag">
+    <div class="dh">
+      <div>
+        <b>Parts Bag</b>
+        <span class="dh-sub" id="dsub">0 parts</span>
+      </div>
+      <button class="x" id="close" aria-label="Close parts bag">✕</button>
+    </div>
+    <div class="ship">
+      <div id="ship"></div>
+      <div class="pbar"><i id="fp"></i></div>
+    </div>
+    <div class="di" id="lines"></div>
+    <div class="df">
+      <div id="tot"></div>
+      <button class="add big" id="co">Proceed to checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
